@@ -36,3 +36,7 @@ Before escalating a persistent fiber drop or authentication failure:
 - [ ] WAN interface mode confirmed (DHCP vs. PPPoE vs. Static)
 - [ ] VLAN tagging verified on custom hardware
 - [ ] Sanitized `pppd` / system handshake logs attached
+
+---
+## Additional Runbooks
+- [Wi-Fi & DNS Connectivity Troubleshooting Guide](./wifi-dns-troubleshooting.md)
